@@ -1,0 +1,11 @@
+[project]
+name = "uniqreo"
+version = "0.1.0"
+description = "Video uniqueization tool for generating unique copies with different digital fingerprints"
+requires-python = ">=3.11"
+dependencies = [
+    "ffmpeg-python",
+]
+
+[dependency-groups]
+dev = []
